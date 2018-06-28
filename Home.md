@@ -11,6 +11,8 @@ instead of changing that version, is better to clone it and apply those changes 
 
 In this way, the evaluation process will happen for all available versions and RRE will provide the delta / trend between each subsequent versions, so you can immediately get fine-grained picture about where the system is going, in terms of relevance.  
 
+The following sections highlight the most important features of the project.
+
 ## Set of Search Quality Evaluation tools
 RRE is not a monolithic piece of software, it has been built keeping in mind a fundamental aspect: modularity and extensibility.       
 You will find a lot of modules within this repository. All of them round around a central thing called **rre-core** which provides, as the name suggests, the core evaluation functionalities. 
