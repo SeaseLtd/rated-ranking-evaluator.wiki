@@ -2,5 +2,5 @@
 [2. Quick Start](QuickStart)        
 [3. Project Structure](ProjectStructure)    
 [4. Evaluation Measures](EvaluationMeasures)    
-&nbsp;[4.1 Available Measures](AvailableMeasures)    
-&nbsp;[4.2 Metrics Framework](MetricsFramework)    
+&nbsp;&nbsp;[4.1 Available Measures](AvailableMeasures)    
+&nbsp;&nbsp;[4.2 Metrics Framework](MetricsFramework)    
