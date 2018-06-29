@@ -1,0 +1,69 @@
+If you're starting from scratch or if you don't use Java as programming language in your project, the **RRE Maven Archetype** will create a project template already set up with all what you need to run an evaluation suite.  
+      
+The **RRE Maven archetype** generates a Maven project skeleton with all required folders and configuration. In each folder there’s a README and a sample content. The skeleton can be used as a basis for your Java project and it can be used as it is, just for running the quality evaluation (in this case your main project could live somewhere else and could have nothing to do with Java).    
+
+## Prerequisites
+* Java 8 or later
+* Apache Maven 3.x
+
+The items above are required in any case, even if you're not using Java as programming language. RRE is written in Java, so if you want to execute it, Java (and Apache Maven as well) is a must.   
+
+## Step 1: configure the repository
+
+
+## Step 2: generate the project
+Open a command line and go to the directory where you want to host the project. Then, execute the following command:
+
+### Apache Solr
+```
+mvn archetype:generate \
+-B \
+-DarchetypeGroupId=io.sease \
+-DarchetypeArtifactId=rre-maven-solr-archetype \
+-DarchetypeVersion=1.0 \
+-DgroupId=com.yourcompany.whatever \
+-DartifactId=solr-project-example \
+-Dversion=1.0 \
+-DsolrVersion=7.1.0
+```
+    
+Where:    
+    
+* groupId: it is the Maven group identifier of your project  
+* artifactId: it is the Maven artifact identifier of your project     
+* version: it is the version you want to assign to your project    
+* solrVersion: as the name suggests, this is the target Solr version   
+
+At the end of the creation process, you will find the following structure:
+
+![solr-archetype](https://user-images.githubusercontent.com/7569632/42074967-01ab95de-7b6f-11e8-80cd-72e2f448541a.png) 
+
+### Elasticsearch
+```
+mvn archetype:generate \
+-B \
+-DarchetypeGroupId=io.sease \
+-DarchetypeArtifactId=rre-maven-elasticsearch-archetype \
+-DarchetypeVersion=1.0 \
+-DgroupId=com.yourcompany.whatever \
+-DartifactId=elasticsearch-project-example \
+-Dversion=1.0 \
+-DesVersion=6.2.2
+```
+    
+Where:    
+    
+* groupId: it is the Maven group identifier of your project  
+* artifactId: it is the Maven artifact identifier of your project     
+* version: it is the version you want to assign to your project    
+* esVersion: this is the target Elasticsearch version   
+
+At the end of the creation process, you will find the following structure:
+
+![es_archetype](https://user-images.githubusercontent.com/7569632/42074958-f4c8b61c-7b6e-11e8-8515-6a19a7fa2c2f.png)
+
+Regardless the target search platform you've used, at this point you have a project which is properly configured in terms of folders structure and plugin configuration (see the generated pom.xml). Under each folder you will find a sample content (which strongly depends on the target platform) and a README file.  
+
+## Step 3: run the evaluation process with sample data
+
+## Step 4: replace the sample data
