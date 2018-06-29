@@ -3,8 +3,6 @@
 
 (Wikipedia)    
 
-The current RRE release focuses on offline metrics. 
-
 ## Available Measures
 The following list includes the leaf-level RRE built-in metrics which can be used out of the box. "Leaf" because those metrics are computed at leaf level in the domain model, which means they are computed at query level:    
  
