@@ -14,3 +14,5 @@ The RRE repository has been structured as an Apache Maven multi-module project, 
         * **rre-search-platform-elasticsearch-impl**: Elasticsearch binding
         * **rre-search-platform-solr-impl**: Apache Solr binding 
     * **rre-server**: see [RRE Server](RRE%20Server)
+
+Being a Maven project, in case you would like to contribute, it's very easy to load the whole project into your favorite IDE. However, in case you run in some trouble please contact us, we will be happy to help you. 
