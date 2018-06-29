@@ -1,4 +1,4 @@
-The RRE Maven Plugin is the the component which is in charge of executing the RRE evaluation process during a Maven build cycle. The following snippet provides an example of its configuration.  
+The RRE Maven Plugin is the component which is in charge of executing the RRE evaluation process during a Maven build cycle. The following snippet provides an example of its configuration.  
 
 ```xml
 <plugin>
