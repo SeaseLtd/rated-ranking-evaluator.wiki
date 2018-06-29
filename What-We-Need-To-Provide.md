@@ -20,7 +20,7 @@ The actual content of the configuration sets actually depends on the target sear
 ## Ratings
 The ratings files, which are provided in JSON format, are the core input of RRE. Each ratings file is a structured set of judgements (i.e. relevant documents for a given query). It’s not a plain list (e.g. q1=d1,d3,d9,d24) because it is structured on top of the composite RRE domain model.
 
-In the ratings file we can define all things that compose the RRE domain model: corpus, topics, query groups, and queries. Once arrived at query group level, we can list all documents which are relevant to all queries belonging to that group and, for each relevant document, we can express a gain, which indicates how much a document is relevant. 
+In the ratings file we can define all things that compose the RRE domain model: corpus, topics, query groups, and queries. Once arrived at query group level, we can list all documents which are relevant to all queries belonging to that group and, for each relevant document, we can express a judgment, which indicates how much a document is relevant. If a document is in this list, that means it is relevant for the current query.
 
 The current implementation uses a three-level judgement, but this is one thing that most probably will be generalised in future versions:
 
@@ -28,3 +28,17 @@ The current implementation uses a three-level judgement, but this is one thing t
 * 2 => relevant
 * 3 => very relevant   
 
+Note that only few metrics (e.g. AP or NDCG) use that value because the most part of the currently available metrics (e.g. Precision, Recall, P@k) are only interested in a binary judgment (relevant or not).
+
+![ratings](https://user-images.githubusercontent.com/7569632/42095412-d40c7afa-7bb2-11e8-8baf-37c7edd0e10c.png)
+
+### Query Templates
+For each query (or for each query group) it’s possible to define a query template, which is a kind of query shape containing one or more placeholders. Then, in the ratings file you can reference one of those defined templates and you can provide a value for each placeholder.    
+Templates have been introduced in order to:
+* allow a common query management between search platforms
+* define complex queries 
+* define runtime parameters that cannot be statically determined (e.g. filters)
+
+In the picture below you can see three examples: the first two are examples of Solr queries, while the third is using Elasticsearch.
+
+![query_templates](https://user-images.githubusercontent.com/7569632/42095548-38ffb2ba-7bb3-11e8-9d0a-36c74cd4f954.png)
