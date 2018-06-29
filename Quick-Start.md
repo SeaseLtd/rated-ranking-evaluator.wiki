@@ -63,7 +63,7 @@ The Wiki contains a detailed description of the [Maven Plugin](Maven Plugin); on
 
 The [Maven Plugin](Maven Plugin) produces the evaluation result as a JSON file, under the target/rre directory. Another plugin, which is actually a Maven Reporting Plugin, takes this data in input and produces different outputs. The reporting plugin must be configured as in the following example:
 
-```
+```xml
 <plugin>
     <groupId>io.sease</groupId>
     <artifactId>rre-maven-report-plugin</artifactId>
