@@ -15,20 +15,20 @@ Add the following content to the settings.xml file:
 ```xml
 <settings>
     <profiles>
-	  <profile>
-	  	<id>sease</id>
-		<repositories>
-			  <repository>
-				<id>archetype</id>
-				<name>Sease repository</name>
-				<url>https://raw.github.com/SeaseLtd/rated-ranking-evaluator/mvn-repo</url>
-				<snapshots>
-					<enabled>true</enabled>
-					<updatePolicy>always</updatePolicy>
-				</snapshots>
-			  </repository>
-		  </repositories>
-	  </profile>
+      <profile>
+           <id>sease</id>
+           <repositories>
+		 <repository>
+			 <id>archetype</id>
+			 <name>Sease repository</name>
+			 <url>https://raw.github.com/SeaseLtd/rated-ranking-evaluator/mvn-repo</url>
+			 <snapshots>
+				 <enabled>true</enabled>
+				 <updatePolicy>always</updatePolicy>
+			 </snapshots>
+		 </repository>
+	   </repositories>
+      </profile>
     </profiles>
 </settings>
 ```   
