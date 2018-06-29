@@ -116,7 +116,9 @@ Note that the pom.xml of the generated project contains another commented output
 <configuration>
     <formats>
       <param>spreadsheet</param>
-      <!-- IMPORTANT: uncomment the following line if you're running the RRE server -->
+      <!-- 
+           IMPORTANT: uncomment the following line 
+           if you're running the RRE server -->
       <!--
           <param>rre-server</param>
        -->
