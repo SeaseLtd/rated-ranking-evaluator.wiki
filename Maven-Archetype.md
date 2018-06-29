@@ -65,5 +65,38 @@ At the end of the creation process, you will find the following structure:
 Regardless the target search platform you've used, at this point you have a project which is properly configured in terms of folders structure and plugin configuration (see the generated pom.xml). Under each folder you will find a sample content (which strongly depends on the target platform) and a README file.  
 
 ## Step 3: run the evaluation process with sample data
+Open a shell in the project directory (i.e. the directory which contains the pom.xml file) and run one of the following command: 
+
+```
+> mvn clean install
+```
+
+The RRE Maven plugin and RRE Maven reporting plugin will execute. After the build, under the target folder you will find:
+
+* rre/evaluation.json: the evaluation process result, the main RRE output
+* site/rre-report.xlsx: the evaluation data in a spreadsheet format. 
+
+You can also run the evaluation and the reporting as separate tasks: 
+
+```
+> mvn rre:evaluate
+```
+
+```
+> mvn rre-report:report
+```
+
+Note that the pom.xml of the generated project contains another commented output format, which is the RRE Server bind: 
+
+```xml
+                <configuration>
+                    <param>spreadsheet</param>
+                    <!-- IMPORTANT: uncomment the following line if you're running the RRE server -->
+                    <!--
+                        <param>rre-server</param>
+                    -->
+                </formats>
+```     
+The line above should be uncommented if you are using the RRE Server.  
 
 ## Step 4: replace the sample data
