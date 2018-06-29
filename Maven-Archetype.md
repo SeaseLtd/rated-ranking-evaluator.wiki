@@ -128,3 +128,4 @@ Note that the pom.xml of the generated project contains another commented output
 The line above should be uncommented if you are using the RRE Server.  
 
 ## Step 4: replace the sample data
+It's time to replace the dummy data provided with the example. In order to do that, other than looking at the sample content, please have a look [here](What%20We%20Need%20To%20Provide) where each thing we need to provide to RRE is explained in details. 
