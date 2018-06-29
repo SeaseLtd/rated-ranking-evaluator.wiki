@@ -9,3 +9,22 @@ Although formally a dataset is provided in JSON files, the actual content depend
 Apache Solr datasets are provided using a plain JSON format (no JSON Update Commands!) while Elasticsearch uses the pseudo-json bulk format.   
 
 ![corpus](https://user-images.githubusercontent.com/7569632/42094841-48b69662-7bb1-11e8-9b49-943d2f9bd3a1.png)
+
+## Configuration Sets
+RRE encourages a configuration immutability approach. Even for internal iterations, each time we make a relevant change to the current configuration, it’s better to clone it and move forward with a new version.  
+In this way we’ll end up having the historical progression of our system, and RRE will be able to make comparisons.  
+The actual content of the configuration sets actually depends on the target search platform. For Apache Solr, each version folder (see the image below) contains one or more Solr cores. Elasticsearch instead, contains a JSON file (the "index-shape.json" in the picture below) which contains the index settings & mappings. 
+
+![configuration_sets](https://user-images.githubusercontent.com/7569632/42095032-cccc6d64-7bb1-11e8-8523-42fa33f1f9e0.png)
+
+## Ratings
+The ratings files, which are provided in JSON format, are the core input of RRE. Each ratings file is a structured set of judgements (i.e. relevant documents for a given query). It’s not a plain list (e.g. q1=d1,d3,d9,d24) because it is structured on top of the composite RRE domain model.
+
+In the ratings file we can define all things that compose the RRE domain model: corpus, topics, query groups, and queries. Once arrived at query group level, we can list all documents which are relevant to all queries belonging to that group and, for each relevant document, we can express a gain, which indicates how much a document is relevant. 
+
+The current implementation uses a three-level judgement, but this is one thing that most probably will be generalised in future versions:
+
+* 1 => marginally relevant
+* 2 => relevant
+* 3 => very relevant   
+
