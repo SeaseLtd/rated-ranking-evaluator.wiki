@@ -13,7 +13,7 @@
 [7. Apache Maven](ApacheMaven)      
 &nbsp;&nbsp;[7.1 Maven Plugin](MavenPlugin)        
 &nbsp;&nbsp;[7.2 Maven Reporting Plugin](MavenReportingPlugin)   
-&nbsp;&nbsp;[7.3 Maven Archetype](MavenArchetype)     
+&nbsp;&nbsp;[7.3 Maven Archetype](Maven Archetype)     
 [8. Search Platform Framework](SearchPlatformFramework)    
 &nbsp;&nbsp;[8.1 Apache Solr](ApacheSolrBinding)       
 &nbsp;&nbsp;[8.2 Elasticsearch](Elasticsearch)   
