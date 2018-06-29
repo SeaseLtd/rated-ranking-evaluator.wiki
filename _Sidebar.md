@@ -2,7 +2,7 @@
 [2. Quick Start](QuickStart)        
 [3. Project Structure](ProjectStructure)    
 [4. Evaluation Measures](EvaluationMeasures)    
-&nbsp;&nbsp;[4.1 Available Measures](AvailableMeasures)    
+&nbsp;&nbsp;[4.1 Available Measures](Available%20Measures)    
 &nbsp;&nbsp;[4.2 Metrics Framework](MetricsFramework)      
 [5. How does it work?](HowDoesItWork)        
 &nbsp;&nbsp;[5.1 Domain Model](DomainModel)          
