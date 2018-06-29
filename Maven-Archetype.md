@@ -113,13 +113,15 @@ You can also run the evaluation and the reporting as separate tasks:
 Note that the pom.xml of the generated project contains another commented output format, which is the RRE Server bind: 
 
 ```xml
-                <configuration>
-                    <param>spreadsheet</param>
-                    <!-- IMPORTANT: uncomment the following line if you're running the RRE server -->
-                    <!--
-                        <param>rre-server</param>
-                    -->
-                </formats>
+<configuration>
+    <formats>
+      <param>spreadsheet</param>
+      <!-- IMPORTANT: uncomment the following line if you're running the RRE server -->
+      <!--
+          <param>rre-server</param>
+       -->
+    </formats>
+</configuration>
 ```     
 The line above should be uncommented if you are using the RRE Server.  
 
