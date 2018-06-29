@@ -1,4 +1,13 @@
-The RRE Maven Plugin is the component which is in charge of executing the RRE evaluation process during a Maven build cycle. The following snippet provides an example of its configuration.  
+The RRE Maven Plugin is the component which is in charge of executing the RRE evaluation process during a Maven build cycle. 
+The following RRE Maven plugin are available:
+
+* io.sease:rre-maven-solr-plugin:&lt;version>: for Apache Solr 
+* io.sease:rre-maven-elasticsearch-plugin:&lt;version>: for Elasticsearch 
+
+You should replace the version placeholder with the platform version you want to use. We choose to go with the same versions of the target platforms so the association between the product and the plugin is easy to remember.  
+We are constantly updating the supported versions for both platform, but it's possible that your specific version couldn't yet in.   
+  
+The following snippet provides an example of the (Solr in this case) plugin configuration.  
 
 ```xml
 <plugin>
