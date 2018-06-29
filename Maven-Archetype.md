@@ -9,7 +9,29 @@ The **RRE Maven archetype** generates a Maven project skeleton with all required
 The items above are required in any case, even if you're not using Java as programming language. RRE is written in Java, so if you want to execute it, Java (and Apache Maven as well) is a must.   
 
 ## Step 1: configure the repository
+The RRE Maven archetypes are not hosted in the central repository, so we need to configure Maven in order to proper locate the required artifacts. This is done in a file called **settings.xml** located under the **$HOME/.m2** folder. If the file doesn't exist you must create it.
+Add the following content to the settings.xml file: 
 
+```xml
+<settings>
+    <profiles>
+	  <profile>
+	  	<id>sease</id>
+		<repositories>
+			  <repository>
+				<id>archetype</id>
+				<name>Sease repository</name>
+				<url>https://raw.github.com/SeaseLtd/rated-ranking-evaluator/mvn-repo</url>
+				<snapshots>
+					<enabled>true</enabled>
+					<updatePolicy>always</updatePolicy>
+				</snapshots>
+			  </repository>
+		  </repositories>
+	  </profile>
+    </profiles>
+</settings>
+```   
 
 ## Step 2: generate the project
 Open a command line and go to the directory where you want to host the project. Then, execute the following command:
@@ -17,6 +39,7 @@ Open a command line and go to the directory where you want to host the project. 
 ### Apache Solr
 ```
 mvn archetype:generate \
+-Psease \
 -B \
 -DarchetypeGroupId=io.sease \
 -DarchetypeArtifactId=rre-maven-solr-archetype \
@@ -41,6 +64,7 @@ At the end of the creation process, you will find the following structure:
 ### Elasticsearch
 ```
 mvn archetype:generate \
+-Psease
 -B \
 -DarchetypeGroupId=io.sease \
 -DarchetypeArtifactId=rre-maven-elasticsearch-archetype \
@@ -73,8 +97,8 @@ Open a shell in the project directory (i.e. the directory which contains the pom
 
 The RRE Maven plugin and RRE Maven reporting plugin will execute. After the build, under the target folder you will find:
 
-* rre/evaluation.json: the evaluation process result, the main RRE output
-* site/rre-report.xlsx: the evaluation data in a spreadsheet format. 
+* **rre/evaluation.json**: the evaluation process result, the main RRE output
+* **site/rre-report.xlsx**: the evaluation data in a spreadsheet format. 
 
 You can also run the evaluation and the reporting as separate tasks: 
 
