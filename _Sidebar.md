@@ -1,7 +1,7 @@
 [1. What is it?](Home)       
 [2. Quick Start](QuickStart)        
 [3. Project Structure](ProjectStructure)    
-[4. Evaluation Measures](EvaluationMeasures)    
+[4. Evaluation Measures](Evaluation%20Measures)    
 &nbsp;&nbsp;[4.1 Available Measures](Available%20Measures)    
 &nbsp;&nbsp;[4.2 Metrics Framework](MetricsFramework)      
 [5. How does it work?](HowDoesItWork)        
