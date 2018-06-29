@@ -8,7 +8,6 @@ The current RRE release focuses on offline metrics. The following list includes 
 * **Precision**: the fraction of retrieved documents that are relevant
 * **Recall**: the fraction of relevant documents that are retrieved
 * **Precision at 1**: this metric indicates if the first top result in the list is relevant or not.
-* **Precision at 1**: this metric indicates if the first top result in the list is relevant or not.
 * **Precision at 2**: same as above but it consider the first two results.
 * **Precision at 3**: same as above but it consider the first three results.
 * **Precision at 10**: this metric measures the number of relevant results in the top 10 search results
