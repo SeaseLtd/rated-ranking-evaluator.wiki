@@ -20,8 +20,12 @@ In the example above, you can immediately see why there’s a loss of precision 
 ![topnresults](https://user-images.githubusercontent.com/7569632/42097277-0a005596-7bb8-11e8-9fce-9e96d974387f.png)
 
 ## Get me up and running
-Shortly the v1.0 will be pushed out. Prior to that, other than cloning the project and build it, you can download the executable jar from here. Once you get the RRE Server jar, just execute the following command: 
+Shortly the v1.0 will be pushed out. Prior to that, other than cloning the project and build it, you can download the executable jar from (here)[https://github.com/SeaseLtd/rated-ranking-evaluator/releases/download/0.9/rre-server-1.0.jar]. Once you get the RRE Server jar, just execute the following command: 
 
 ```
 > java -jar rre-server-1.0.jar
 ```
+
+Then, open a web browser and go to the following address: _http://127.0.0.1:8080_ 
+
+Note that at the very beginning the RRE Server won't have any evaluation data, and as consequence of that the console will be empty. Only after a build The console will start displaying useful data (like in the screenshot above)
