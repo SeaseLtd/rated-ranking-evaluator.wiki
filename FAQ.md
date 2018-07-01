@@ -10,5 +10,30 @@ Shortly, it can be outlined as follows:
 * Licensed under **Apache 2.0**
 * **Open to contributions!**
 
+## What it offers out of the box?
+The current implementation provides a rich ecosystem, with a core module (rre-core) that can be used programmatically in your application, a Maven plugin which allow you to inject the evaluation process as part of the build cycle, a Maven Archetype for creating a project skeleton with everything configured (useful also if you don't use Java as main programming language), a Maven Report plugin for producing different kinds of output, a server module called "RRE Server" which allows you to have a real-time updated view of the executed evaluation processes.
 
+## What are the currently supported metrics?
+You can see an updated list [here](Evaluation%20Measures#available-measures).
+
+## How can I implement a custom metric?
+Other than the metrics above, which are available as part of the system itself, RRE comes with a kind of mini-framework for building and pluggin-in new metrics. 
+You can information about the metric frameworks [here](Evaluation%20Measures#metrics-framework). After the custom metric has been implemented you must inform RRE about it. This process actually depends on the runtime container where RRE is running; for example, if you're using the [Maven Plugin](Maven%20Plugin), then configuring a new metric is trivial, just add its FQDN in the configuration section of the plugin, in the pom.xml:
+
+```xml
+<plugin>
+    <groupId>io.sease</groupId>
+    <artifactId>rre-maven-solr-plugin</artifactId>
+    <version>7.1.0</version>
+    <configuration>
+        ...
+        <metrics>
+            ....
+            <param>my.package.MyCustomMetric</param>
+        </metrics>
+    </configuration>
+   ...
+</plugin>
+```
+    
 
