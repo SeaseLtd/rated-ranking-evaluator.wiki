@@ -18,3 +18,10 @@ In this way you can get immediately the meaning of each metric and its values be
 In the example above, you can immediately see why there’s a loss of precision (first metric) between v1.0, v1.1, which got fixed in v1.2.
 
 ![topnresults](https://user-images.githubusercontent.com/7569632/42097277-0a005596-7bb8-11e8-9fce-9e96d974387f.png)
+
+## Get me up and running
+Shortly the v1.0 will be pushed out. Prior to that, other than cloning the project and build it, you can download the executable jar from here. Once you get the RRE Server jar, just execute the following command: 
+
+```
+> java -jar rre-server-1.0.jar
+```
