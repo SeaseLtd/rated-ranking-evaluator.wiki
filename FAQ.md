@@ -11,8 +11,15 @@ Shortly, it can be outlined as follows:
 * **Open to contributions!**
 
 ## What it offers out of the box?
-The current implementation provides a rich ecosystem, with a core module (rre-core) that can be used programmatically in your application, a Maven plugin which allow you to inject the evaluation process as part of the build cycle, a Maven Archetype for creating a project skeleton with everything configured (useful also if you don't use Java as main programming language), a Maven Report plugin for producing different kinds of output, a server module called "RRE Server" which allows you to have a real-time updated view of the executed evaluation processes.
+The current implementation provides a rich ecosystem, with 
 
+* a rich [Domain Model](Domain%20Model) for modelling your evaluation context    
+* a **core module** (rre-core) that can be used programmatically in your application    
+* a **[Maven Plugin](Maven%20Plugin)** which allow you to inject the evaluation process as part of the build cycle    
+* a **[Maven Archetype](Maven%20Archetype)** for creating a project skeleton with everything configured (useful also if you don't use Java as main programming language)    
+* a **[Maven Report Plugin](Maven%20Reporting%20Plugin)** for producing different kinds of output    
+* a server module called **[RRE Server](RRE%20Server)** which allows you to have a real-time updated view of the executed evaluation processes.   
+   
 ## What are the currently supported metrics?
 You can see an updated list [here](Evaluation%20Measures#available-measures).
 
@@ -36,4 +43,3 @@ You can information about the metric frameworks [here](Evaluation%20Measures#met
 </plugin>
 ```
     
-
