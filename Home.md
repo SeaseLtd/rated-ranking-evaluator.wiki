@@ -29,7 +29,7 @@ So as consequence of that, we provided, where it makes sense, a level of abstrac
 
 ## Multi (Search) Platform
 RRE doesn't target a specific search platform. It provides, as mentioned before, an abstraction layer which defines through interfaces, the expected lifecycle methods that a search platform must have in order to be integrated in a search quality evaluation process.      
-As part of the current release we provide two bindings: Apache Solr and Elasticsearch (see the supported versions in this Wiki).   
+As part of the current release we provide two bindings: Apache Solr and Elasticsearch (see the [supported platforms](Supported%20Versions) section).   
    
 ## Written in Java but it can be used also in non-Java projects
 RRE is entirely written in Java but it can be used also in non Java projects, by means of the **RRE Maven archetype** or (not part of the current release) **RRE CLI**.    
