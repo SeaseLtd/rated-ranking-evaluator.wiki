@@ -14,7 +14,7 @@ Shortly, it can be outlined as follows:
 The current implementation provides a rich ecosystem, with 
 
 * a rich [Domain Model](Domain%20Model) for modelling your evaluation context    
-* a **core module** (rre-core) that can be used programmatically in your application    
+* a **[core module](https://github.com/SeaseLtd/rated-ranking-evaluator/tree/master/rre-core)** that can be used programmatically in your application    
 * a **[Maven Plugin](Maven%20Plugin)** which allow you to inject the evaluation process as part of the build cycle    
 * a **[Maven Archetype](Maven%20Archetype)** for creating a project skeleton with everything configured (useful also if you don't use Java as main programming language)    
 * a **[Maven Report Plugin](Maven%20Reporting%20Plugin)** for producing different kinds of output    
@@ -42,4 +42,5 @@ You can information about the metric frameworks [here](Evaluation%20Measures#met
    ...
 </plugin>
 ```
+
     
