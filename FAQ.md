@@ -19,7 +19,17 @@ The current implementation provides a rich ecosystem, with
 * a **[Maven Archetype](Maven%20Archetype)** for creating a project skeleton with everything configured (useful also if you don't use Java as main programming language)    
 * a **[Maven Report Plugin](Maven%20Reporting%20Plugin)** for producing different kinds of output    
 * a server module called **[RRE Server](RRE%20Server)** which allows you to have a real-time updated view of the executed evaluation processes.   
-   
+
+## and what if I don't use Java?
+You can have your main project(s) written elsewhere in somewhat language, you can have the configuration of the search platform you're using wherever you like. 
+At the same time you should have a Maven (empty) project created with our (Maven Archetype)[Maven%20Archetype], which is pre-configured with all RRE plugins, and properly configured, it will point to your configuration files (which again, can be elsewhere, not under that project). That means in order to run the evaluation process you need on your machine
+
+* Java (8 or later)
+* Apache Maven (3.x)
+
+after that, follow the (instruction)[Apache%Archetype] for creating a skeleton project, configure the project so it will know where the evaluation inputs are, and enjoy.   
+For any question, feel free to open an issue or contact us! 
+
 ## What are the currently supported metrics?
 You can see an updated list [here](Evaluation%20Measures#available-measures).
 
