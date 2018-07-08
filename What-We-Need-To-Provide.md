@@ -28,6 +28,35 @@ The current implementation uses a three-level judgement, but this is one thing t
 * 2 => relevant
 * 3 => very relevant   
 
+within the "relevant_documents" node, you can provide the judgements in one of the following (alternative) ways: 
+
+```json
+"relevant_documents": {
+   "docid1": {
+       "gain": 2
+   }, 
+   "docid2": {
+       "gain": 2
+   }, 
+   "docid3": {
+       "gain": 3
+   }, 
+   "docid5": {
+       "gain": 2
+   }, 
+   "docid99": {
+       "gain": 3
+   }
+}
+```
+
+```json
+"relevant_documents": {
+   "2": ["docid1", "docid2", "docid5"],
+   "3": ["docid3", "docid99"]   
+}
+```
+
 Note that only few metrics (e.g. AP or NDCG) use that value because the most part of the currently available metrics (e.g. Precision, Recall, P@k) are only interested in a binary judgment (relevant or not).
 
 ![ratings](https://user-images.githubusercontent.com/7569632/42095412-d40c7afa-7bb2-11e8-8baf-37c7edd0e10c.png)
