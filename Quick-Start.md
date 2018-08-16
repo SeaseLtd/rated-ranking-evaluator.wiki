@@ -8,7 +8,7 @@ The quickest way to start with RRE is through the available Maven plugins. In th
 So at the end, in order to have a first taste of RRE, we need to create a project from scratch (by means of the RRE Maven Archetype) or to configure an existing project. Let's detail both alternatives. 
 
 ## New Project 
-You should only follow all what is already described in the [Maven Archetype](Maven Archetype) page.    
+You should only follow all what is already described in the [Maven Archetype](Maven%20Archetype) page.    
 The archetype will create a new project skeleton targeted for the requested search platform, with everything already configured. Each folder expected by RRE contains a sample file and a README. You can immediately run an evaluation process using the sample data. 
 
 All what you need to provide is real data, that is data extracted from your business domain that will be used for running the evaluation process.   
@@ -18,6 +18,16 @@ In case you're already working with a Java + Maven project, configuring RRE is p
 First, we need to declare the Sease repository, because RRE artifacts aren't hosted in the central repository:
 
 ```xml
+<pluginRepositories>
+   <pluginRepository>
+      <id>sease</id>
+      <url>https://raw.github.com/SeaseLtd/rated-ranking-evaluator/mvn-repo</url>
+   </pluginRepository>
+</pluginRepositories>
+
+...
+
+
 <plugin>
     <groupId>io.sease</groupId>
     <artifactId>rre-maven-solr-plugin</artifactId>
