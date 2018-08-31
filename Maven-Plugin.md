@@ -57,4 +57,17 @@ As you can see from the last part, you can bind the evaluation to a specific pha
 ```
 > mvn rre:evaluate
 ```
+
+Each concrete plugin implementation (e.g. ApacheSolr or Elasticsearch at the moment) can add specific configuration parameters. The following sections list those additional settings. 
+
+## Elasticsearch
+The Elasticsearch plugin binding allows an additional "plugins" parameter which is a list of custom plugins we want to load as part of the embedded instance. This is useful when the project contains some customisations (i.e. a plugin) in the search workflow we want to deploy in the Elasticsearch cluster.
+
+```xml
+<plugins>
+    <param>com.yourcompany.project.PluginXYZ</param>
+    <param>com.othercompany.es.plugins.PluginHJQ</param>
+    ...
+</plugins>   
+```
    
