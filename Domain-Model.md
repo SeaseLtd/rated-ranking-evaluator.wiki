@@ -6,19 +6,22 @@ Apart the top level entity, which represents an evaluation instance and it acts 
 
 ## Corpus 
 An evaluation process can involve more than one dataset, targeting a given search platform. Within the RRE context the following terms are considered synonyms: corpus, dataset, test collection.   
-Each corpus must be located under the corpora configuration folder and it is then referenced in one or more ratings file.   
+Each corpus must be located under the corpora configuration folder and it is then referenced in one or more ratings file.      
 The internal format depends on the target search platform (see [What We Need To Provide](What%We%Need%To%Provide) for details about the format).
 
 ## Topic
-Within a corpus, we can have zero or more topics which map the user information need we want to satisfy with the  search system. This is a logical, business-level entity which usually doesn't correspond to what we know as a "query".
+Within a corpus, we can have zero or more topics which map the user information need we want to satisfy with the  search system. This is a logical, business-level entity which usually doesn't correspond to what we know as a "query".    
+
 This element is optional: if your domain model doesn't organise query groups in topics, then you can omit the topic level; RRE will create an "unnamed" topic node which will act as logical parent of all query groups.   
 
 ## Query Group
-Instead of modelling the query level as a direct child of topics, RRE provides a further abstraction layer called "Query Group", which basically is a group of queries that are supposed to produce the same results. So here we can group a source query with several variants, for testing things like lowercasing, diacritics normalisation, stemming. 
+Instead of modelling the query level as a direct child of topics, RRE provides a further abstraction layer called "Query Group", which basically is a group of queries that are supposed to produce the same results. So here we can group a source query with several variants, for testing things like lowercasing, diacritics normalisation, stemming.    
+
 This element is optional: if your domain model doesn't organise queries in query groups and topics, then you can omit these levels; RRE will create an "unnamed" topic node and an "unnamed" query group node, which will act as logical parents of all queries.   
    
 ## Query 
-At query level we have to declare the query shape which will get executed on the target search platform. It's possible to define several variants/forms of the same query. 
+At query level we have to declare the query shape which will get executed on the target search platform. It's possible to define several variants/forms of the same query.   
+
 For example, you can define at this level several queries like "Weather Report", "WEATHER REPORT", "Weather reports" because they are supposed to produce the same result (i.e. their results will be computed against the same relevant documents set). 
 
 ## Version 
