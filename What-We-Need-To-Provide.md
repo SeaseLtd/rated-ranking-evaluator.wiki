@@ -22,6 +22,9 @@ The ratings files, which are provided in JSON format, are the core input of RRE.
 
 In the ratings file we can define all things that compose the RRE domain model: corpus, topics, query groups, and queries. Once arrived at query group level, we can list all documents which are relevant to all queries belonging to that group and, for each relevant document, we can express a judgment, which indicates how much a document is relevant. If a document is in this list, that means it is relevant for the current query.
 
+> The only mandatory element is "queries": topics and query groups are optional, and in case they are omitted RRE will create "unnamed" nodes which act as logical parents. This is useful when your evaluation model is simpler than that deep nested model. For example you want to declare only a set of query groups, without dividing them by topic.
+
+
 The current implementation uses a three-level judgement, but this is one thing that most probably will be generalised in future versions:
 
 * 1 => marginally relevant
