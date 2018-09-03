@@ -10,13 +10,16 @@ Each corpus must be located under the corpora configuration folder and it is the
 The internal format depends on the target search platform (see [What We Need To Provide](What%We%Need%To%Provide) for details about the format).
 
 ## Topic
-Within a corpus, we can have one or more topics which map the user information need we want to satisfy with the  search system. This is a logical, business-level entity which usually doesn't correspond to what we know as a "query".
+Within a corpus, we can have zero or more topics which map the user information need we want to satisfy with the  search system. This is a logical, business-level entity which usually doesn't correspond to what we know as a "query".
+This element is optional: if your domain model doesn't organise query groups in topics, then you can omit the topic level; RRE will create an "unnamed" topic node which will act as logical parent of all query groups.   
 
 ## Query Group
-Instead of modelling the query level as a direct child of topics, RRE provides a further abstraction layer called "Query Group", which basically is a group of queries that are supposed to produce the same results. So here we can group a source query with several variants, for testing things like lowercasing, diacritics normalisation, stemming.    
-
+Instead of modelling the query level as a direct child of topics, RRE provides a further abstraction layer called "Query Group", which basically is a group of queries that are supposed to produce the same results. So here we can group a source query with several variants, for testing things like lowercasing, diacritics normalisation, stemming. 
+This element is optional: if your domain model doesn't organise queries in query groups and topics, then you can omit these levels; RRE will create an "unnamed" topic node and an "unnamed" query group node, which will act as logical parents of all queries.   
+   
 ## Query 
-At query level we have to declare the query shape which will get executed on the target search platform.
+At query level we have to declare the query shape which will get executed on the target search platform. It's possible to define several variants/forms of the same query. 
+For example, you can define at this level several queries like "Weather Report", "WEATHER REPORT", "Weather reports" because they are supposed to produce the same result (i.e. their results will be computed against the same relevant documents set). 
 
 ## Version 
 A query will be executed n times, where n is the number of versions of our system. For example, if we have three version (v1.1, v1.2 and v1.3), the same query will be executed three times, once for each configuration version. Metrics are primarily computed at this level and as consequence of that, each version will have one or more metrics associated.   
