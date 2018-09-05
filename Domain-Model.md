@@ -27,6 +27,8 @@ For example, you can define at this level several queries like "Weather Report",
 ## Version 
 A query will be executed n times, where n is the number of versions of our system. For example, if we have three version (v1.1, v1.2 and v1.3), the same query will be executed three times, once for each configuration version. Metrics are primarily computed at this level and as consequence of that, each version will have one or more metrics associated.   
 
+The RRE engine allows to declare which version should be included or excluded from the evaluation process. Those constraints can be passed to the engine programmatically (if you're using RRE in your code) or through the runtime container (e.g. Maven plugin). 
+
 ## Metric 
 The leaf entity is a metric, computed after executing a given query against a given system version. 
 
