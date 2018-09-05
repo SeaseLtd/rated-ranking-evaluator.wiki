@@ -20,6 +20,13 @@ The following snippet provides an example of the (Solr in this case) plugin conf
         <ratings-folder>${basedir}/src/solr/ratings</ratings-folder>
         <templates-folder>${basedir}/src/solr/templates</templates-folder>
         <fields>id,product_name</fields>
+        <include>
+            <param>v1.[0|1]</param>
+            <param>v1.10</param>
+        </include>
+        <exclude>
+            <param>v2.*</param>
+        </exclude> 
         <metrics>
             <param>io.sease.rre.core.domain.metrics.impl.Precision</param>
             <param>io.sease.rre.core.domain.metrics.impl.Recall</param>
@@ -50,6 +57,7 @@ Where:
 * **corpora-folder**: the folder that contains one or more ratings/judgements set. See [here](What%20We%20Need%20To%20Provide#ratings) for more details.  
 * **templates-folder**: the folder that contains the query templates.   
 * **fields**: RRE collects, for each query execution, the top 10 results. This parameter declares the stored fields that will be retained, for each result.
+* **include/exclude**: optional constraints which declare the versions which will be part of the evaluation process. Values can be literals or regex. In the example above, we want to include version v1.0,v1.1,v1.10 and we want to exclude all versions 2.*     
 * **metrics**: a list of metrics that will be computed in the evaluation process. Each metric is declared using its FQDN. See [here](Evaluation%20Measures#available-measures) for an updated list of all available metrics.
 
 As you can see from the last part, you can bind the evaluation to a specific phase (package in the example above) or you can run it isolately with the following command: 
