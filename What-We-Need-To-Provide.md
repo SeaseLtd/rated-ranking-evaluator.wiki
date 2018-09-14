@@ -8,6 +8,11 @@ In some functional scenarios, where the system manages different entity kinds (e
 Although formally a dataset is provided in JSON files, the actual content depends on the target search platform.
 Apache Solr datasets are provided using a plain JSON format (no JSON Update Commands!) while Elasticsearch uses the pseudo-json bulk format.   
 
+The file must be a .json file or it can also be a compressed (.zip) file, which in this case must contain the .json file with the actual data. This is useful when you have huge dataset files. 
+
+If RRE detects a zip file, first it will uncompress it in a temporary folder (the folder indicated by the "java.io.tmpdir" system property) and then it proceed with the evaluation.  
+
+
 ![corpus](https://user-images.githubusercontent.com/7569632/42094841-48b69662-7bb1-11e8-9b49-943d2f9bd3a1.png)
 
 ## Configuration Sets
