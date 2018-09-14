@@ -59,8 +59,10 @@ within the "relevant_documents" node, you can provide the judgements in one of t
    "3": ["docid3", "docid99"]   
 }
 ```
+A couple of things: 
 
-Note that only few metrics (e.g. AP or NDCG) use that value because the most part of the currently available metrics (e.g. Precision, Recall, P@k) are only interested in a binary judgment (relevant or not).
+* "gain" can also be replaced with "rating"     
+* only few metrics (e.g. AP or NDCG) use that "gain" value because the most part of the currently available metrics (e.g. Precision, Recall, P@k) are only interested in a binary judgment (relevant or not).
 
 ![ratings](https://user-images.githubusercontent.com/7569632/42095412-d40c7afa-7bb2-11e8-8baf-37c7edd0e10c.png)
 
