@@ -1,5 +1,3 @@
-#### The Sease Maven repository indicated below is under maintenance so at the moment the only way to use RRE is clone & build the repository. We are working for fixing this issue as soon as possible.
-
 The quickest way to start with RRE is through the available Maven plugins. In this context, you can be in one of the following scenarios:    
 
  * **An existing project which already uses Java and Apache Maven**: perfect, all you need to do is to configure the RRE plugin in the pom.xml
