@@ -72,7 +72,7 @@ mvn archetype:generate \
 -DgroupId=com.yourcompany.whatever \
 -DartifactId=elasticsearch-project-example \
 -Dversion=1.0 \
--DesVersion=6.2.2
+-DesVersion=6.3.2
 ```
     
 Where:    
