@@ -81,3 +81,5 @@ Templates have been introduced in order to:
 In the picture below you can see three examples: the first two are examples of Solr queries, while the third is using Elasticsearch.
 
 ![query_templates](https://user-images.githubusercontent.com/7569632/42095548-38ffb2ba-7bb3-11e8-9d0a-36c74cd4f954.png)
+
+You may also create multiple version folders (v1.0, v1.1, v1.2, etc) and keep different query template versions in those folders.  This will run evaluations for each query template version and allows you easily to compare across query template changes.
