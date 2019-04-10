@@ -78,4 +78,20 @@ The Elasticsearch plugin binding allows an additional "plugins" parameter which 
     ...
 </plugins>   
 ```
+
+## Parameterized Metrics
+Some metrics are parameterized for configurable K values.  For example, the below parameterizedMetric f1At1 will evaluate F-Measure with the parameters beta=1 and k=1, and store the output value in the field 'f1At1', which matches the tag name:
+```xml
+        <metrics>
+            <param>io.sease.rre.core.domain.metrics.impl.Precision</param>
+            <param>io.sease.rre.core.domain.metrics.impl.Recall</param>
+        </metrics>
+        <parameterizedMetrics>
+            <f1At1>
+                <class>io.sease.rre.core.domain.metrics.impl.FMeasureAtK</class>
+                <beta>1</beta>
+                <k>1</k>
+            </f1At1>
+        </parameterizedMetrics>
+```
    
