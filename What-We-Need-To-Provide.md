@@ -71,6 +71,84 @@ A couple of things:
 
 ![ratings](https://user-images.githubusercontent.com/7569632/42095412-d40c7afa-7bb2-11e8-8baf-37c7edd0e10c.png)
 
+A more complete example of a ratings file:
+
+```json
+{
+  "index": "<string>",
+  "corpora_field": "<string>",
+  "id_field": "<string>",
+  "topics": [
+    {
+      "description": "<string>",
+      "query_groups": [
+        {
+          "name": "<string>",
+          "queries": [
+            {
+              "template": "<string>",
+              "placeholders": {
+                "$key": "<value>",
+              }
+            }
+          ],
+          "relevant_documents": [
+            {
+              "document_id": {
+                "gain": "<number>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "query_groups": [
+    {
+      "name": "<string>",
+      "queries": [
+        {
+          "template": "<string>",
+          "placeholders": {
+            "$key": "<value>",
+          }
+        }
+      ],
+      "relevant_documents": [
+        {
+          "document_id": {
+            "gain": "<number>"
+          }
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "template": "<string>",
+      "placeholders": {
+        "$key": "<value>",
+      }
+    }
+  ]
+}
+```
+
+* `index`: index name in ElasticSearch/collection name in Solr
+* `corpora_field`: not required for external Solr/ElasticSearch, corresponds to corpus filename
+* `id_field`: Field in schema to represent as document ID
+* `topics`: optional list of topics and/or query groups
+  * `description`: Title of a topic used in reporting ouotput
+  * `query_groups`: list of queries that are grouped with the same name and topic
+    * `name`: query name used for the reporting
+    * `queries`: list of queries to execute for a topic
+      * `template`: String name for the template this query uses
+      * placeholders: Object of key-value pairs to substitute in the template
+  * `relevant_documents`: list objects with mapping documents to gain or relevance values
+* `query_groups`: list of objects with related queries.  Can exist outside of `topics`, is optional
+* `queries`: required* list of objects for template and placeholder substitutions for evaluations.  
+  * *If `topics` and `query_groups` do not exist
+
 ### Query Templates
 For each query (or for each query group) it’s possible to define a query template, which is a kind of query shape containing one or more placeholders. Then, in the ratings file you can reference one of those defined templates and you can provide a value for each placeholder.    
 Templates have been introduced in order to:
