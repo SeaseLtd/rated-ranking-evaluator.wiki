@@ -1,12 +1,13 @@
 RRE is not tied to a specific search platform. That's the reason we have built an abstraction layer for defining the expected callback a search platform must have, in order to be integrated within an RRE evaluation process. 
 
-The current release includes two binding, which are the most popular search platforms: Apache Solr and Elasticsearch. We're setting up the Maven repository for hosting as much versions as possible. See below for an updated list of supported versions. 
+The current release includes two bindings, which are the most popular search platforms: Apache Solr and Elasticsearch. We're setting up the Maven repository for hosting as much versions as possible. See below for an updated list of supported versions. 
 
-If you want to implement a new search platform binding, the first place where your should have a look is the **rre-search-platform module**. It consists of (at time of writing) three modules: 
+If you want to implement a new search platform binding, the first place where your should have a look is the **rre-search-platform module**. It consists of (at time of writing) four modules: 
 
 * **rre-search-platform-api**: search platform abstraction layer 
-* **rre-search-platform-elasticsearch-impl**: Elasticsearch binding
+* **rre-search-platform-elasticsearch-impl**: Elasticsearch binding (both internal and external Elasticsearch implementations)
 * **rre-search-platform-solr-impl**: Apache Solr binding
+* **rre-search-platform-external-solr-impl**: Apache Solr binding for connecting to an external Solr server/cluster.
 
 The first module provides the actual abstraction layer, which consists of a couple of classes (actually a class and an interface):   
 
