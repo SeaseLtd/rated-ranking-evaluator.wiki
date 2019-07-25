@@ -36,7 +36,9 @@ Add the following content to the settings.xml file:
 ## Step 2: generate the project
 Open a command line and go to the directory where you want to host the project. Then, execute the following command:
 
-### Apache Solr
+### Apache Solr (Embedded)
+Apache Solr will run in an embedded mode. RRE will take care about the entire Solr lifecycle (e.g. start, load, query, stop).
+
 ```
 mvn archetype:generate \
 -Psease \
@@ -60,6 +62,28 @@ Where:
 At the end of the creation process, you will find the following structure:
 
 ![solr-archetype](https://user-images.githubusercontent.com/7569632/42074967-01ab95de-7b6f-11e8-80cd-72e2f448541a.png) 
+
+### Apache Solr (External)
+In this context, an external instance of Apache Solr is supposed to be up and running somewhere. RRE will only query that instance without any further interaction (e.g. load, start, stop).
+```
+mvn archetype:generate \
+-Psease \
+-B \
+-DarchetypeGroupId=io.sease \
+-DarchetypeArtifactId=rre-maven-external-solr-archetype \
+-DarchetypeVersion=1.0 \
+-DgroupId=com.yourcompany.whatever \
+-DartifactId=solr-project-example \
+-Dversion=1.0 \
+-DsolrVersion=7.1.0
+```
+    
+Where:    
+    
+* groupId: it is the Maven group identifier of your project  
+* artifactId: it is the Maven artifact identifier of your project     
+* version: it is the version you want to assign to your project    
+* solrVersion: as the name suggests, this is the target Solr version
 
 ### Elasticsearch
 ```
