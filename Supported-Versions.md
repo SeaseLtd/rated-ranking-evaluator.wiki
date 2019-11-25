@@ -8,7 +8,6 @@ This page, which is constantly updated, lists all the platform and the correspon
 | 6.3.2  | 7.7.2  |
 | 6.4.3  | 8.3.0  |
 | 6.5.4  | |
-| 6.4.3  | |
 | 6.6.2  |   |
 | 6.7.2  |   |
 | 6.8.4  |   |
