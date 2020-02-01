@@ -8,11 +8,6 @@ The following list includes the leaf-level RRE built-in metrics which can be use
  
 * **Precision**: the fraction of retrieved documents that are relevant
 * **Recall**: the fraction of relevant documents that are retrieved
-* **Precision at 1**: this metric indicates if the first top result in the list is relevant or not.
-* **Precision at 1**: this metric indicates if the first top result in the list is relevant or not.
-* **Precision at 2**: same as above but it consider the first two results.
-* **Precision at 3**: same as above but it consider the first three results.
-* **Precision at 10**: this metric measures the number of relevant results in the top 10 search results
 * **Reciprocal Rank**: it is the multiplicative inverse of the rank of the first "correct" answer: 1 for first place, 1/2 for second place, 1/3 for third and so on.
 * **Expected Reciprocal Rank (ERR)**: An extension of Reciprocal Rank with graded relevance, measures the expected reciprocal length of time that the user will take to find a relevant document.
 * **Average Precision**: the area under the precision-recall curve.
