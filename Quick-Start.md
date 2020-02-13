@@ -61,7 +61,7 @@ First, we need to declare the Sease repository, because RRE artifacts aren't hos
 </plugin>
 ```
 
-The Wiki contains a detailed description of the [Maven Plugin](Maven Plugin); once this has been setup you can run the evaluation process by executing one of the follow commands: 
+The Wiki contains a detailed description of the [[Maven Plugin]]; once this has been setup you can run the evaluation process by executing one of the follow commands: 
 
 ```
 > mvn install
@@ -71,7 +71,7 @@ The Wiki contains a detailed description of the [Maven Plugin](Maven Plugin); on
 > mvn rre:evaluate
 ```
 
-The [Maven Plugin](Maven Plugin) produces the evaluation result as a JSON file, under the target/rre directory. Another plugin, which is actually a Maven Reporting Plugin, takes this data in input and produces different outputs. The reporting plugin must be configured as in the following example:
+The [[Maven Plugin]] produces the evaluation result as a JSON file, under the target/rre directory. Another plugin, which is actually a [[Maven Reporting Plugin]], takes this data in input and produces different outputs. The reporting plugin must be configured as in the following example:
 
 ```xml
 <plugin>
@@ -97,7 +97,7 @@ The [Maven Plugin](Maven Plugin) produces the evaluation result as a JSON file, 
 
 Note that, although it's a **Maven Reporting Plugin**,it has to be configured under the **build/plugins** section, in the pom.xml.
 
-The sample configuration above uses two outputs (the two available at the moment). The first is a spreadsheet which produces a file that can be read with LibreOffice Calc or Microsoft Excel. The second format sends the evaluation data to a running [RRE Server](RRE Server) instance. If the server is not running and up, then the plugin will report a connection error.
+The sample configuration above uses two outputs (the two available at the moment). The first is a spreadsheet which produces a file that can be read with LibreOffice Calc or Microsoft Excel. The second format sends the evaluation data to a running [[RRE Server]] instance. If the server is not running and up, then the plugin will report a connection error.
 
 The plugin can be executed directly within the build cycle or explicitly using the following command: 
 
