@@ -7,7 +7,7 @@ Apart the top level entity, which represents an evaluation instance and it acts 
 ## Corpus 
 An evaluation process can involve more than one dataset, targeting a given search platform. Within the RRE context the following terms are considered synonyms: corpus, dataset, test collection.   
 Each corpus must be located under the corpora configuration folder and it is then referenced in one or more ratings file.      
-The internal format depends on the target search platform (see [What We Need To Provide](What%We%Need%To%Provide) for details about the format).
+The internal format depends on the target search platform (see [[What We Need To Provide]] for details about the format).
 
 ## Topic
 Within a corpus, we can have zero or more topics which map the user information need we want to satisfy with the  search system. This is a logical, business-level entity which usually doesn't correspond to what we know as a "query".    
