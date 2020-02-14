@@ -22,20 +22,20 @@ The current implementation provides a rich ecosystem, with
 
 ## ...and what if I don't use Java?
 You can have your main project(s) written elsewhere in somewhat language, you can have the configuration of the search platform you're using wherever you like. 
-At the same time you should have a Maven (empty) project created with our (Maven Archetype)[Maven%20Archetype], which is pre-configured with all RRE plugins, and properly configured, it will point to your configuration files (which again, can be elsewhere, not under that project). That means in order to run the evaluation process you need on your machine
+At the same time you should have a Maven (empty) project created with our [[Maven Archetype]], which is pre-configured with all RRE plugins, and properly configured, it will point to your configuration files (which again, can be elsewhere, not under that project). That means in order to run the evaluation process you need on your machine
 
 * Java (8 or later)
 * Apache Maven (3.x)
 
-after that, follow the (instruction)[Apache%Archetype] for creating a skeleton project, configure the project so it will know where the evaluation inputs are, and enjoy.   
+after that, follow the [[Maven Archetype]] instructions for creating a skeleton project, configure the project so it will know where the evaluation inputs are, and enjoy.   
 For any question, feel free to open an issue or contact us! 
 
 ## What are the currently supported metrics?
-You can see an updated list [here](Evaluation%20Measures#available-measures).
+You can see an updated list on the [[Evaluation Measures]].
 
 ## How can I implement a custom metric?
 Other than the metrics above, which are available as part of the system itself, RRE comes with a kind of mini-framework for building and pluggin-in new metrics. 
-You can information about the metric frameworks [here](Evaluation%20Measures#metrics-framework). After the custom metric has been implemented you must inform RRE about it. This process actually depends on the runtime container where RRE is running; for example, if you're using the [Maven Plugin](Maven%20Plugin), then configuring a new metric is trivial, just add its FQDN in the configuration section of the plugin, in the pom.xml:
+You can information about the metric frameworks [here](Evaluation%20Measures#metrics-framework). After the custom metric has been implemented you must inform RRE about it. This process actually depends on the runtime container where RRE is running; for example, if you're using the [[Maven Plugin]], then configuring a new metric is trivial, just add its FQDN in the configuration section of the plugin, in the pom.xml:
 
 ```xml
 <plugin>
