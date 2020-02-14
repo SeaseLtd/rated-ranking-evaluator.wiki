@@ -49,7 +49,7 @@ mvn archetype:generate \
 -DgroupId=com.yourcompany.whatever \
 -DartifactId=solr-project-example \
 -Dversion=1.0 \
--DsolrVersion=7.1.0
+-DsolrVersion=7.7.2
 ```
     
 Where:    
@@ -75,7 +75,7 @@ mvn archetype:generate \
 -DgroupId=com.yourcompany.whatever \
 -DartifactId=solr-project-example \
 -Dversion=1.0 \
--DsolrVersion=7.1.0
+-DsolrVersion=7.7.2
 ```
     
 Where:    
