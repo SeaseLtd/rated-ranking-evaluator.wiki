@@ -85,7 +85,7 @@ Where:
 * version: it is the version you want to assign to your project    
 * solrVersion: as the name suggests, this is the target Solr version
 
-### Elasticsearch
+### Elasticsearch (Embedded)
 ```
 mvn archetype:generate \
 -Psease
@@ -109,6 +109,28 @@ Where:
 At the end of the creation process, you will find the following structure:
 
 ![es_archetype](https://user-images.githubusercontent.com/7569632/42074958-f4c8b61c-7b6e-11e8-8515-6a19a7fa2c2f.png)
+
+### Elasticsearch (External)
+```
+mvn archetype:generate \
+-Psease
+-B \
+-DarchetypeGroupId=io.sease \
+-DarchetypeArtifactId=rre-maven-external-elasticsearch-archetype \
+-DarchetypeVersion=1.0 \
+-DgroupId=com.yourcompany.whatever \
+-DartifactId=elasticsearch-project-example \
+-Dversion=1.0 \
+-DesVersion=6.3.2
+```
+    
+Where:    
+    
+* groupId: it is the Maven group identifier of your project  
+* artifactId: it is the Maven artifact identifier of your project     
+* version: it is the version you want to assign to your project    
+* esVersion: this is the target Elasticsearch version   
+
 
 Regardless the target search platform you've used, at this point you have a project which is properly configured in terms of folders structure and plugin configuration (see the generated pom.xml). Under each folder you will find a sample content (which strongly depends on the target platform) and a README file.  
 
