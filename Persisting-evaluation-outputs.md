@@ -27,7 +27,7 @@ Each persistence handler in the configuration should be given a name, which can 
         <persistence>
           <handlers>
             <!-- Define each handler implementation with a name -->
-            <json>io.sease.rre.persitence.impl.JsonPersistenceHandler</json>
+            <json>io.sease.rre.persistence.impl.JsonPersistenceHandler</json>
             <es_local>io.sease.rre.persistence.impl.ElasticsearchPersistenceHandler</es_local>
             <es_shared>io.sease.rre.persistence.impl.ElasticsearchPersistenceHandler</es_shared>
           </handlers>
