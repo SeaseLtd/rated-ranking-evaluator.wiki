@@ -23,6 +23,15 @@ Each persistence handler in the configuration should be given a name, which can 
       <groupId>io.sease</groupId>
       <artifactId>rre-maven-elasticsearch-plugin</artifactId>
       <version>${elasticsearch.version}</version>
+      <dependencies>
+        <!-- Each additional persistence plugin needs to be defined here -->
+        <!-- Dependency for Elasticsearch persistence -->
+        <dependency>
+          <groupId>io.sease</groupId>
+          <artifactId>rre-persistence-plugin-elasticsearch</artifactId>
+          <version>${elasticsearch.version}</version>
+        </dependency>
+      </dependencies>
       <configuration>
         <persistence>
           <handlers>
