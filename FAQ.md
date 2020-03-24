@@ -53,4 +53,5 @@ You can information about the metric frameworks [here](Evaluation%20Measures#met
 </plugin>
 ```
 
-    
+## How do I change the port for RRE Server?
+Change the default port from `8080` to something else by adding `--server.port=8090` to the startup command.
