@@ -27,6 +27,8 @@ The following snippet provides an example of the (Solr in this case) plugin conf
         <exclude>
             <param>v2.*</param>
         </exclude> 
+        <maximumGrade>3</maximumGrade>
+        <missingGrade>2</missingGrade>
         <metrics>
             <param>io.sease.rre.core.domain.metrics.impl.Precision</param>
             <param>io.sease.rre.core.domain.metrics.impl.Recall</param>
@@ -38,6 +40,9 @@ The following snippet provides an example of the (Solr in this case) plugin conf
             <param>io.sease.rre.core.domain.metrics.impl.PrecisionAtThree</param>
             <param>io.sease.rre.core.domain.metrics.impl.PrecisionAtTen</param>
         </metrics>
+        <parameterizedMetrics>
+          <!-- Parameterized metric configuration - see below -->
+        </parameterizedMetrics>
     </configuration>
     <executions>
         <execution>
@@ -57,7 +62,9 @@ Where:
 * **corpora-folder**: the folder that contains one or more ratings/judgements set. See [here](What%20We%20Need%20To%20Provide#ratings) for more details.  
 * **templates-folder**: the folder that contains the query templates.   
 * **fields**: RRE collects, for each query execution, the top 10 results. This parameter declares the stored fields that will be retained, for each result.
-* **include/exclude**: optional constraints which declare the versions which will be part of the evaluation process. Values can be literals or regex. In the example above, we want to include version v1.0,v1.1,v1.10 and we want to exclude all versions 2.*     
+* **include/exclude**: optional constraints which declare the versions which will be part of the evaluation process. Values can be literals or regex. In the example above, we want to include version v1.0,v1.1,v1.10 and we want to exclude all versions 2.*
+* **maximumGrade**: the maximum grade expected in a set of judgements, used by certain metrics. May be overridden in the `parameterizedMetrics` section for specific metric evaluations.
+* **missingGrade**: the grade that should be assigned to documents that have not been graded.
 * **metrics**: a list of metrics that will be computed in the evaluation process. Each metric is declared using its FQDN. See [here](Evaluation%20Measures#available-measures) for an updated list of all available metrics.
 
 As you can see from the last part, you can bind the evaluation to a specific phase (package in the example above) or you can run it isolately with the following command: 
@@ -80,7 +87,8 @@ The Elasticsearch plugin binding allows an additional "plugins" parameter which 
 ```
 
 ## Parameterized Metrics
-Some metrics are parameterized for configurable K values.  For example, the below parameterizedMetric f1At1 will evaluate F-Measure with the parameters beta=1 and k=1, and store the output value in the field 'f1At1', which matches the tag name:
+
+Some metrics are parameterized to allow configurations other than the defaults. For example, the below parameterizedMetric f1At1 will evaluate F-Measure with the parameters beta=1 and k=1, and store the output value in the field `f1@1`. Similarly, the `expectedReciprocalRank` will evaluate ERR@10, with a maximum grade of 4, and a missing grade of 2.5, storing the output value in the field `ERR@10_missing2.5`:
 ```xml
         <metrics>
             <param>io.sease.rre.core.domain.metrics.impl.Precision</param>
@@ -92,6 +100,16 @@ Some metrics are parameterized for configurable K values.  For example, the belo
                 <beta>1</beta>
                 <k>1</k>
             </f1At1>
+            <expectedReciprocalRank>
+                <class>io.sease.rre.core.domain.metrics.impl.ExpectedReciprocalRank</class>
+                <k>10</k>
+                <maximumGrade>4</maximumGrade>
+                <missingGrade>2.5</missingGrade>
+                <name>ERR@10_missing2.5</name>
+            </expectedReciprocalRank_optimistic>
         </parameterizedMetrics>
 ```
-   
+
+**Note:** All parameterized metrics **must** supply a `class` element containing the full evaluation class name.
+
+For a full set of additional parameters, see the [Controlling evaluation](https://github.com/SeaseLtd/rated-ranking-evaluator/wiki/Evaluation%20Measures#controlling-evaluation) section of the [Evaluation Measures](https://github.com/SeaseLtd/rated-ranking-evaluator/wiki/Evaluation%20Measures) wiki page.
