@@ -106,7 +106,7 @@ Some metrics are parameterized to allow configurations other than the defaults. 
                 <maximumGrade>4</maximumGrade>
                 <missingGrade>2.5</missingGrade>
                 <name>ERR@10_missing2.5</name>
-            </expectedReciprocalRank_optimistic>
+            </expectedReciprocalRank>
         </parameterizedMetrics>
 ```
 
