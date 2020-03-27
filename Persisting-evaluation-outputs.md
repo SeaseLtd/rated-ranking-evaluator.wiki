@@ -34,6 +34,7 @@ Each persistence handler in the configuration should be given a name, which can 
       </dependencies>
       <configuration>
         <persistence>
+          <useTimestampAsVersion>false</useTimestampAsVersion>
           <handlers>
             <!-- Define each handler implementation with a name -->
             <json>io.sease.rre.persistence.impl.JsonPersistenceHandler</json>
@@ -55,6 +56,8 @@ Each persistence handler in the configuration should be given a name, which can 
 ```
 
 You may have as many persistence handlers defined as you like, provided they have unique names.
+
+The `useTimestampAsVersion` option will set the version value in the output documents to the current timestamp, represented as the number of seconds since the Unix epoch. If this is set to `true`, you should only have a single configuration version - having more than one will stop the evaluation process.
 
 
 ### JSON configuration
