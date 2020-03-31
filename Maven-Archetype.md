@@ -132,6 +132,27 @@ Where:
 * esVersion: this is the target Elasticsearch version   
 
 
+### Generic search API
+```
+mvn archetype:generate \
+-Psease
+-B \
+-DarchetypeGroupId=io.sease \
+-DarchetypeArtifactId=rre-maven-generic-search-archetype \
+-DarchetypeVersion=1.0 \
+-DgroupId=com.yourcompany.whatever \
+-DartifactId=generic-search-project-example \
+-Dversion=1.0
+```
+    
+Where:    
+* groupId: it is the Maven group identifier of your project  
+* artifactId: it is the Maven artifact identifier of your project     
+* version: it is the version you want to assign to your project    
+
+The generic search archetype has marked placeholders in the pom.xml for you to fill in additional details, such as the details of your SearchPlatform implementation. Unlike the Solr and Elasticsearch archetypes, it will not work "out of the box" without these details being supplied.
+
+
 Regardless the target search platform you've used, at this point you have a project which is properly configured in terms of folders structure and plugin configuration (see the generated pom.xml). Under each folder you will find a sample content (which strongly depends on the target platform) and a README file.  
 
 ## Step 3: run the evaluation process with sample data
