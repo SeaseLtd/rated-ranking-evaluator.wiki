@@ -3,6 +3,7 @@ The following RRE Maven plugin are available:
 
 * io.sease:rre-maven-solr-plugin:&lt;version>: for Apache Solr 
 * io.sease:rre-maven-elasticsearch-plugin:&lt;version>: for Elasticsearch 
+* io.sease:rre-maven-generic-search-plugin:1.0 for other APIs
 
 You should replace the version placeholder with the platform version you want to use. We choose to go with the same versions of the target platforms so the association between the product and the plugin is easy to remember.  
 We are constantly updating the supported versions for both platform, but it's possible that your specific version couldn't yet in.   
@@ -85,6 +86,13 @@ The Elasticsearch plugin binding allows an additional "plugins" parameter which 
     ...
 </plugins>   
 ```
+
+## Generic search
+
+The generic search API provides the option to connect to search APIs other than Solr or Elasticsearch (for example, a web application in front of Solr, Elasticsearch, or another search platform), although they do require some additional development on the part of the user.
+
+Further information is available in the [plugin directory](https://github.com/SeaseLtd/rated-ranking-evaluator/tree/master/rre-maven-plugin/rre-maven-generic-search-plugin) in the repository.
+
 
 ## Parameterized Metrics
 
