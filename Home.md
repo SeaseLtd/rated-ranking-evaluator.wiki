@@ -31,7 +31,16 @@ With this in mind, we provided, where it makes sense, a level of abstraction whi
 
 ## Multi (Search) Platform
 RRE doesn't target a specific search platform. It provides, as mentioned before, an abstraction layer which defines, through interfaces, the expected lifecycle methods that a search platform must have in order to be integrated in a search quality evaluation process.      
-As part of the current release we provide two bindings: Apache Solr and Elasticsearch (see the [supported platforms](Supported%20Versions) section).   
+There are three types of lifecycles that are supported by RRE:
+
+1) Full Lifecycle, meaning standing up the search engine from scratch with it's configuration, indexing the data into it, and then running the regression tests.  Currently support is for Apache Solr and Elasticsearch (see the [supported platforms](Supported%20Versions) section).
+
+2) External Solr and Elasticsearch.  In this situation we assume that the configuration and data has already been deployed, and we're just running the regression tests directly against these engines.
+
+3) Custom Search Engine Adapter.  You may have wrapped Solr and Elasticsearch in your own APIs, or even be using a complete different search engine altogether!  We now provide an abstraction layer that lets you create your own Adapter.
+
+Learn more in the [Search Platform Framework] section.   
+
    
 ## Written in Java, but can also be used in non-Java projects
 RRE is entirely written in Java, but it can be used in non-Java projects by means of the **RRE Maven archetype** or (not part of the current release) **RRE CLI**.
