@@ -3,7 +3,7 @@ The Rated Ranking Evaluator (RRE) is a search quality evaluation tool which, as 
 Shortly, it can be outlined as follows: 
 
 * A set of **search quality evaluation** tools
-* A search quality evaluation **framework** (currently targeting **Apache Solr** and **Elasticsearch**)
+* A search quality evaluation **framework** (currently targeting **Apache Solr** and **Elasticsearch**, though now you can adapt to your own [Search API](Search%20Platform%20Framework)
 * **Multi** (search) platform   
 * Written in **Java**
 * It can be used also in **non-Java projects**
