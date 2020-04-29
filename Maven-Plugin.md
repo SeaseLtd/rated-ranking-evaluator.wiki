@@ -60,7 +60,7 @@ Where:
 
 * **configurations-folder**: the folder that contains the configuration sets. The content, as described [here](What%20We%20Need%20To%20Provide#configuration-sets) depends on the target search platform.     
 * **corpora-folder**: the folder that contains the datasets. Each datasets must have the format required by the target search platform. See [here](What%20We%20Need%20To%20Provide#corpus) for more details.    
-* **corpora-folder**: the folder that contains one or more ratings/judgements set. See [here](What%20We%20Need%20To%20Provide#ratings) for more details.  
+* **ratings-folder**: the folder that contains one or more ratings/judgements set. See [here](What%20We%20Need%20To%20Provide#ratings) for more details.  
 * **templates-folder**: the folder that contains the query templates.   
 * **fields**: RRE collects, for each query execution, the top 10 results. This parameter declares the stored fields that will be retained, for each result.
 * **include/exclude**: optional constraints which declare the versions which will be part of the evaluation process. Values can be literals or regex. In the example above, we want to include version v1.0,v1.1,v1.10 and we want to exclude all versions 2.*
