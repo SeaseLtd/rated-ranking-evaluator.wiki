@@ -89,7 +89,7 @@ The Elasticsearch plugin binding allows an additional "plugins" parameter which 
 
 ## Generic search
 
-The generic search API provides the option to connect to search APIs other than Solr or Elasticsearch (for example, a web application in front of Solr, Elasticsearch, or another search platform), although they do require some additional development on the part of the user.
+The generic search API provides the option to connect to search APIs other than Solr or Elasticsearch (for example, a web application in front of Solr, Elasticsearch, or another search platform).  To take advantage of this you will need to build your own adapter from RRE to your search API, which is then used by the Generic search plugin.
 
 Further information is available in the [plugin directory](https://github.com/SeaseLtd/rated-ranking-evaluator/tree/master/rre-maven-plugin/rre-maven-generic-search-plugin) in the repository.
 
