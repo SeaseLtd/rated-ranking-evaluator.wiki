@@ -39,7 +39,7 @@ There are three types of lifecycles that are supported by RRE:
 
 3) Custom Search Engine Adapter.  You may have wrapped Solr and Elasticsearch in your own APIs, or even be using a complete different search engine altogether!  We now provide an abstraction layer that lets you create your own Adapter.
 
-Learn more in the [Search Platform Framework] section.   
+Learn more in the [Search Platform Framework](Search%20Platform%20Framework) section.   
 
    
 ## Written in Java, but can also be used in non-Java projects
