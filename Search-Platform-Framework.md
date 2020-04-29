@@ -15,3 +15,8 @@ The first module provides the actual abstraction layer, which consists of a coup
 * [QueryOrSearchResponse](https://github.com/SeaseLtd/rated-ranking-evaluator/blob/master/rre-search-platform/rre-search-platform-api/src/main/java/io/sease/rre/search/api/QueryOrSearchResponse.java): the class which encapsulates the search results plus some metadata. 
 
 The other modules are the already implemented binding, and maybe it could be useful to have a look at them, if you're thinking to bind a new platform. 
+
+## Creating your own Search Adapter
+The generic search API provides the option to connect to search APIs other than Solr or Elasticsearch (for example, a web application in front of Solr, Elasticsearch, or another search platform).  To take advantage of this you will need to build your own adapter from RRE to your search API, which is then used by the Generic search plugin.
+
+Further information is available in the [plugin directory](https://github.com/SeaseLtd/rated-ranking-evaluator/tree/master/rre-maven-plugin/rre-maven-generic-search-plugin) in the repository.
