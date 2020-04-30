@@ -15,7 +15,8 @@
 &nbsp;&nbsp;[7.2 Maven Reporting Plugin](Maven%20Reporting%20Plugin)   
 &nbsp;&nbsp;[7.3 Maven Archetype](Maven%20Archetype)     
 [8. Search Platform Framework](Search%20Platform%20Framework)    
-&nbsp;&nbsp;[8.1 Supported platforms](Supported%20Versions)    
+&nbsp;&nbsp;[8.1 Supported platforms](Supported%20Versions)
+&nbsp;&nbsp;[8.2 Customising the Search Platform](Customising-the-Search-Platform)
 [9. FAQ](FAQ)      
     
    
