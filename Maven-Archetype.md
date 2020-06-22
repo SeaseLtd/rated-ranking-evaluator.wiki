@@ -88,7 +88,7 @@ Where:
 ### Elasticsearch (Embedded)
 ```
 mvn archetype:generate \
--Psease
+-Psease \
 -B \
 -DarchetypeGroupId=io.sease \
 -DarchetypeArtifactId=rre-maven-elasticsearch-archetype \
@@ -113,7 +113,7 @@ At the end of the creation process, you will find the following structure:
 ### Elasticsearch (External)
 ```
 mvn archetype:generate \
--Psease
+-Psease \
 -B \
 -DarchetypeGroupId=io.sease \
 -DarchetypeArtifactId=rre-maven-external-elasticsearch-archetype \
@@ -135,7 +135,7 @@ Where:
 ### Generic search API
 ```
 mvn archetype:generate \
--Psease
+-Psease \
 -B \
 -DarchetypeGroupId=io.sease \
 -DarchetypeArtifactId=rre-maven-generic-search-archetype \
