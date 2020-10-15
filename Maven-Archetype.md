@@ -139,7 +139,7 @@ mvn archetype:generate \
 -B \
 -DarchetypeGroupId=io.sease \
 -DarchetypeArtifactId=rre-maven-generic-search-archetype \
--DarchetypeVersion=1.0 \
+-DarchetypeVersion=1.1 \
 -DgroupId=com.yourcompany.whatever \
 -DartifactId=generic-search-project-example \
 -Dversion=1.0
@@ -148,7 +148,9 @@ mvn archetype:generate \
 Where:    
 * groupId: it is the Maven group identifier of your project  
 * artifactId: it is the Maven artifact identifier of your project     
-* version: it is the version you want to assign to your project    
+* version: it is the version you want to assign to your project
+
+Note that this archetype was introduced in version 1.1 of the project - it is not available in 1.0.
 
 The generic search archetype has marked placeholders in the pom.xml for you to fill in additional details, such as the details of your SearchPlatform implementation. Unlike the Solr and Elasticsearch archetypes, it will not work "out of the box" without these details being supplied.
 
