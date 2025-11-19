@@ -15,23 +15,32 @@ Add the following content to the settings.xml file:
 ```xml
 <settings>
     <profiles>
-      <profile>
-           <id>sease</id>
-           <repositories>
-		 <repository>
-			 <id>archetype</id>
-			 <name>Sease repository</name>
-			 <url>https://raw.github.com/SeaseLtd/rated-ranking-evaluator/mvn-repo</url>
-			 <snapshots>
-				 <enabled>true</enabled>
-				 <updatePolicy>always</updatePolicy>
-			 </snapshots>
-		 </repository>
-	   </repositories>
-      </profile>
+        <profile>
+            <id>sease</id>
+	    <repositories>
+		<repository>
+		    <id>archetype</id>
+		    <name>Sease repository</name>
+		    <url>https://maven.pkg.github.com/SeaseLtd/rated-ranking-evaluator</url>
+		    <snapshots>
+			<enabled>true</enabled>
+			<updatePolicy>always</updatePolicy>
+		    </snapshots>
+		</repository>
+	    </repositories>
+        </profile>
     </profiles>
+    <servers>
+	<server>
+	    <id>github</id>
+	    <username>YOUR_GITHUB_USERNAME</username>
+	    <password>YOUR_PERSONAL_ACCESS_TOKEN</password>
+	</server>
+    </servers>
 </settings>
+
 ```   
+To create `YOUR_PERSONAL_ACCESS_TOKEN`, go to GitHub profile > Settings > Developer Settings and create your token. 
 
 ## Step 2: generate the project
 Open a command line and go to the directory where you want to host the project. Then, execute the following command:
