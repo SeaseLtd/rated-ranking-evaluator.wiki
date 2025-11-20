@@ -32,7 +32,7 @@ Add the following content to the settings.xml file:
     </profiles>
 	<servers>
 		<server>
-			<id>github</id>
+			<id>archetype</id>
 			<username>YOUR_GITHUB_USERNAME</username>
 	    	<password>YOUR_PERSONAL_ACCESS_TOKEN</password>
 		</server>
