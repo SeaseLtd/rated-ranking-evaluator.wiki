@@ -15,11 +15,26 @@ Add the following content to the settings.xml file:
 ```xml
 <settings>
     <profiles>
-        <profile>
-           	<id>sease</id>
+		<profile>
+			<id>sease</id>
 			<repositories>
+
+				<!-- 1️⃣ FIRST: the official Maven Central -->
 				<repository>
-					<id>archetype</id>
+					<id>central</id>
+					<name>Maven Central</name>
+					<url>https://repo.maven.apache.org/maven2</url>
+					<releases>
+						<enabled>true</enabled>
+					</releases>
+					<snapshots>
+						<enabled>false</enabled>
+					</snapshots>
+				</repository>
+
+				<!-- 2️⃣ THEN: the Sease GitHub registry -->
+				<repository>
+					<id>sease</id>
 					<name>Sease repository</name>
 					<url>https://maven.pkg.github.com/SeaseLtd/rated-ranking-evaluator</url>
 					<snapshots>
@@ -27,9 +42,10 @@ Add the following content to the settings.xml file:
 						<updatePolicy>always</updatePolicy>
 					</snapshots>
 				</repository>
-	        </repositories>
-        </profile>
-    </profiles>
+
+			</repositories>
+		</profile>
+	</profiles>
 	<servers>
 		<server>
 			<id>archetype</id>
