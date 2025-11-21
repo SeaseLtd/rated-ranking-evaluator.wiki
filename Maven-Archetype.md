@@ -18,8 +18,6 @@ Add the following content to the settings.xml file:
 		<profile>
 			<id>sease</id>
 			<repositories>
-
-				<!-- 1️⃣ FIRST: the official Maven Central -->
 				<repository>
 					<id>central</id>
 					<name>Maven Central</name>
@@ -31,8 +29,6 @@ Add the following content to the settings.xml file:
 						<enabled>false</enabled>
 					</snapshots>
 				</repository>
-
-				<!-- 2️⃣ THEN: the Sease GitHub registry -->
 				<repository>
 					<id>sease</id>
 					<name>Sease repository</name>
