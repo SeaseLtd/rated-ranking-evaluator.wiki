@@ -38,7 +38,6 @@ Add the following content to the settings.xml file:
 						<updatePolicy>always</updatePolicy>
 					</snapshots>
 				</repository>
-
 			</repositories>
 		</profile>
 	</profiles>
